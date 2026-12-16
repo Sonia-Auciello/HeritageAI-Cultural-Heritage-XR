@@ -1,0 +1,1 @@
+PASS: WebXR emulata avviata, grilletto sul pannello Avanti, cambio stazione e ritorno alla galleria.

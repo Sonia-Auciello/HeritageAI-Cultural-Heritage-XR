@@ -1,0 +1,28 @@
+HERITAGEAI · EDIZIONE PILOTA (8.2)
+Progetto portfolio di Sonia Auciello
+
+DOCUMENTAZIONE IN ITALIANO
+Materiali/HeritageAI_Guida_8.2_IT.pdf — 8 pagine con istruzioni e risultati
+Materiali/HeritageAI_Presentazione_8.2_IT.pptx — 10 slide con note del relatore
+
+SOLO PER VEDERLO
+Apri Materiali/HeritageAI_Demo_8.2.mp4. Nessuna installazione.
+Apri Materiali/HeritageAI_Confronto_8.2.html per i risultati sulle foto.
+Metodo e istruzioni per nuove foto in docs/VERIFICA_8.2.md.
+
+PER PROVARLO
+1. Estrai tutto lo ZIP. Serve Python 3.11 o 3.12.
+2. Su Windows apri Avvia_Demo_Pilota_Windows.cmd per la mostra.
+   Per modificare il catalogo locale, usa Avvia_HeritageAI_Windows.cmd.
+   La prima volta serve Internet.
+3. Apri http://127.0.0.1:8000, premi «Avvia la demo», poi fai una domanda.
+4. «IA con fonti (RAG)» mostra le evidenze. Senza Qwen ricevi un estratto
+   dichiarato. «Esplora il modello qui» apre il 3D nella stessa visita.
+
+Per ripetere il confronto dopo il primo avvio, apri Verifica_Foto_Windows.cmd.
+Qwen, YOLOX e MobileNetV2 sono facoltativi: vedi README.md.
+Il modello 3D nello schermo non richiede un visore. AR/VR/MR dipendono
+dal dispositivo; non risultano collaudati con un visore fisico.
+
+Prima di una prova in sede, leggi docs/PILOTA.md.
+Per GitHub parti da README.md. Per CV e LinkedIn vedi docs/PORTFOLIO.md.

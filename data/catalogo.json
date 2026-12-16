@@ -1,0 +1,492 @@
+[
+  {
+    "id": "monte",
+    "name": "Castel del Monte",
+    "city": "Andria",
+    "area": "Alta Murgia",
+    "tag": "Patrimonio UNESCO",
+    "period": "XIII secolo",
+    "minutes": 50,
+    "lat": 41.0848,
+    "lng": 16.2709,
+    "summary": "Un ottagono di pietra sulla Murgia, dove forma, luce e architettura parlano la stessa lingua.",
+    "story": "Castel del Monte fu voluto da Federico II. L’impianto ottagonale è il punto di partenza per leggere l’edificio: otto torri ottagonali segnano gli angoli e il cortile riprende la geometria d’insieme. L’UNESCO lo ha iscritto nella Lista del Patrimonio Mondiale nel 1996.",
+    "source": {
+      "name": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/398/"
+    },
+    "photo": {
+      "src": "/media/monte.jpg",
+      "author": "Lohen11",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_-_Exterior.jpg"
+    },
+    "interests": [
+      "architettura",
+      "storia"
+    ],
+    "aliases": [
+      "castel del monte",
+      "alta murgia",
+      "ottagono"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "otto",
+          "ottagono",
+          "ottagonale",
+          "forma",
+          "geometria",
+          "torri",
+          "perché",
+          "cortile",
+          "lati"
+        ],
+        "question": "Perché ha una forma ottagonale?",
+        "answer": "La pianta, il cortile e le otto torri riprendono l’ottagono. Questa coerenza geometrica è documentata dall’UNESCO. La scheda non attribuisce alla forma un unico significato certo."
+      },
+      {
+        "keys": [
+          "federico",
+          "costruito",
+          "chi",
+          "svevia",
+          "fondatore",
+          "quando",
+          "secolo",
+          "committenza"
+        ],
+        "question": "Chi lo fece costruire?",
+        "answer": "Il castello è legato a Federico II di Svevia e risale al XIII secolo. L’UNESCO lo considera un esempio distintivo dell’architettura medievale legata al suo progetto culturale."
+      },
+      {
+        "keys": [
+          "unesco",
+          "patrimonio",
+          "iscritto",
+          "1996"
+        ],
+        "question": "Da quando è patrimonio UNESCO?",
+        "answer": "Castel del Monte è iscritto nella Lista del Patrimonio Mondiale dal 1996. La designazione riguarda, tra l’altro, l’originalità della sua architettura medievale."
+      }
+    ],
+    "model": "/media/castel-del-monte.glb"
+  },
+  {
+    "id": "basilica",
+    "name": "Basilica di San Nicola",
+    "city": "Bari",
+    "area": "Bari Vecchia",
+    "tag": "Romanico pugliese",
+    "period": "XI secolo",
+    "minutes": 35,
+    "lat": 41.13015,
+    "lng": 16.87033,
+    "summary": "Nel cuore di Bari Vecchia, la Basilica racconta la traslazione delle reliquie e il romanico pugliese.",
+    "story": "La Basilica sorge nell’area dell’antica residenza del catepano, governatore bizantino. Il suo sviluppo è legato all’arrivo a Bari delle reliquie di San Nicola nel 1087. La facciata essenziale e le masse della costruzione sono un punto di partenza per osservare il romanico pugliese.",
+    "source": {
+      "name": "Basilica di San Nicola, sito ufficiale",
+      "url": "https://www.basilicasannicola.it/sez/2/la-basilica"
+    },
+    "photo": {
+      "src": "/media/basilica.jpg",
+      "author": "Sciking",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Nicola_-_Facciata.jpg"
+    },
+    "interests": [
+      "architettura",
+      "arte"
+    ],
+    "aliases": [
+      "san nicola",
+      "basilica"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "nicola",
+          "reliquie",
+          "1087",
+          "traslazione",
+          "quando"
+        ],
+        "question": "Quando arrivarono le reliquie?",
+        "answer": "Le reliquie di San Nicola arrivarono a Bari nel 1087. La Basilica è legata alla loro custodia e al culto del santo."
+      },
+      {
+        "keys": [
+          "stile",
+          "romanico",
+          "facciata",
+          "architettura",
+          "architettonico"
+        ],
+        "question": "In quale stile è costruita?",
+        "answer": "La Basilica è un esempio di romanico pugliese. La fonte ufficiale mette in risalto le forme robuste e sobrie, legate alla cultura architettonica di epoca normanna."
+      },
+      {
+        "keys": [
+          "catepano",
+          "bizantino",
+          "prima",
+          "residenza",
+          "dove",
+          "area"
+        ],
+        "question": "Che cosa c’era prima della Basilica?",
+        "answer": "Qui si trovava la residenza del catepano, il governatore bizantino dell’Italia meridionale. La nuova costruzione riutilizzò parte dei materiali preesistenti."
+      }
+    ]
+  },
+  {
+    "id": "svevo",
+    "name": "Castello Svevo di Bari",
+    "city": "Bari",
+    "area": "Bari Vecchia",
+    "tag": "Fortificazione",
+    "period": "XII–XIII secolo",
+    "minutes": 45,
+    "lat": 41.12923,
+    "lng": 16.86694,
+    "summary": "Una fortificazione normanna trasformata nel tempo, alle porte del centro storico di Bari.",
+    "story": "Il Castello fu assediato, distrutto e ricostruito più volte nel XII secolo. Nel XIII secolo entrò nel sistema difensivo di Federico II. La Direzione regionale Musei Puglia segnala l’ingresso originario, il vestibolo e la loggia tra le parti su cui è ancora leggibile l’intervento svevo.",
+    "source": {
+      "name": "Direzione regionale Musei Puglia",
+      "url": "https://museipuglia.cultura.gov.it/musei/castello-svevo-di-bari/"
+    },
+    "photo": {
+      "src": "/media/svevo.jpg",
+      "author": "Ga0708",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Veduta_Esterna_Castello_Svevo.jpg"
+    },
+    "interests": [
+      "storia",
+      "architettura"
+    ],
+    "aliases": [
+      "castello svevo",
+      "castello di bari"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "federico",
+          "svevo",
+          "svevia",
+          "ingresso",
+          "loggia",
+          "vestibolo",
+          "secolo"
+        ],
+        "question": "Dove si vede l’intervento di Federico II?",
+        "answer": "La Direzione regionale Musei Puglia indica l’ingresso originario, il vestibolo e la loggia come punti in cui si riconosce l’impronta dell’intervento federiciano."
+      },
+      {
+        "keys": [
+          "prima",
+          "normanni",
+          "normanno",
+          "storia",
+          "distrutto",
+          "ricostruito",
+          "quando"
+        ],
+        "question": "Com’era prima di Federico II?",
+        "answer": "Nel XII secolo il Castello subì assedi, distruzioni e ricostruzioni. Nel XIII secolo acquisì un ruolo nel sistema difensivo riorganizzato da Federico II."
+      }
+    ]
+  },
+  {
+    "id": "colosseo",
+    "name": "Colosseo",
+    "city": "Roma",
+    "area": "Centro storico",
+    "tag": "Anfiteatro",
+    "period": "I secolo d.C.",
+    "minutes": 50,
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "summary": "L’Anfiteatro Flavio nel cuore archeologico di Roma.",
+    "story": "L’Anfiteatro Flavio, noto come Colosseo, fu costruito nel I secolo d.C. per volontà degli imperatori della dinastia flavia. Ha ospitato spettacoli pubblici come giochi gladiatori e cacce.",
+    "source": {
+      "name": "Parco archeologico del Colosseo",
+      "url": "https://colosseo.it/area/colosseo/"
+    },
+    "photo": {
+      "author": "DAVID ILIFF",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "url": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+      "src": "/media/colosseo.jpg"
+    },
+    "aliases": [
+      "colosseo",
+      "anfiteatro flavio"
+    ],
+    "interests": [
+      "storia",
+      "architettura"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "flavio",
+          "flavia",
+          "quando",
+          "costruito"
+        ],
+        "question": "Quando fu costruito il Colosseo?",
+        "answer": "È un anfiteatro del I secolo d.C., edificato sotto gli imperatori della dinastia flavia."
+      }
+    ]
+  },
+  {
+    "id": "pantheon",
+    "name": "Pantheon",
+    "city": "Roma",
+    "area": "Campo Marzio",
+    "tag": "Tempio e basilica",
+    "period": "Età romana",
+    "minutes": 35,
+    "lat": 41.8986,
+    "lng": 12.4769,
+    "summary": "Una testimonianza dell’architettura romana, oggi Basilica di Santa Maria ad Martyres.",
+    "story": "Il Pantheon è uno degli edifici romani antichi meglio conservati. La sua trasformazione in chiesa nel 609, con la dedicazione a Santa Maria ad Martyres, ha contribuito alla conservazione dell’edificio.",
+    "source": {
+      "name": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/luogo/pantheon"
+    },
+    "photo": {
+      "author": "Julian Lupyan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_Pantheon,_Rome,_Italy.jpg",
+      "src": "/media/pantheon.jpg"
+    },
+    "aliases": [
+      "pantheon",
+      "santa maria ad martyres"
+    ],
+    "interests": [
+      "storia",
+      "architettura"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "chiesa",
+          "609",
+          "basilica",
+          "quando"
+        ],
+        "question": "Quando diventò una chiesa?",
+        "answer": "Secondo il Ministero della Cultura, fu trasformato in chiesa nel 609 e dedicato a Santa Maria ad Martyres."
+      }
+    ]
+  },
+  {
+    "id": "pisa",
+    "name": "Torre di Pisa",
+    "city": "Pisa",
+    "area": "Piazza del Duomo",
+    "tag": "Campanile",
+    "period": "Medioevo",
+    "minutes": 35,
+    "lat": 43.723,
+    "lng": 10.3966,
+    "summary": "La celebre Torre pendente è il campanile del complesso monumentale pisano.",
+    "story": "La Torre pendente è il campanile della piazza del Duomo di Pisa. La scheda ufficiale dell’Opera della Primaziale Pisana documenta un’altezza di circa 56 metri e descrive la sua inclinazione.",
+    "source": {
+      "name": "Opera della Primaziale Pisana · scheda del campanile",
+      "url": "https://www.opapisa.it/wp-content/uploads/2024/07/Scheda_informativa_Campanile_V01.pdf"
+    },
+    "photo": {
+      "author": "Arne Müseler / arne-mueseler.com",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "url": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+      "src": "/media/pisa.jpg"
+    },
+    "aliases": [
+      "torre di pisa",
+      "torre pendente"
+    ],
+    "interests": [
+      "architettura"
+    ],
+    "facts": [
+      {
+        "keys": [
+          "alta",
+          "altezza",
+          "metri",
+          "campanile",
+          "misura"
+        ],
+        "question": "Quanto è alta la Torre?",
+        "answer": "La scheda ufficiale del campanile riporta un’altezza complessiva di circa 56 metri."
+      }
+    ]
+  },
+  {
+    "id": "onda",
+    "name": "La grande onda di Kanagawa",
+    "city": "New York",
+    "area": "The Metropolitan Museum of Art",
+    "tag": "Stampa giapponese",
+    "kind": "Opera d’arte",
+    "period": "Periodo Edo · ca. 1830–1832",
+    "minutes": 15,
+    "lat": null,
+    "lng": null,
+    "summary": "Una stampa di Hokusai in cui un’onda gigantesca fa apparire il monte Fuji lontano e minuscolo.",
+    "story": "La grande onda di Kanagawa è una stampa xilografica di Katsushika Hokusai della serie Trentasei vedute del monte Fuji. Nell’esemplare del Metropolitan Museum of Art, datato intorno al 1830–1832, la grande onda in primo piano e il Fuji in lontananza giocano con il senso delle dimensioni.",
+    "source": {
+      "name": "The Metropolitan Museum of Art · JP1847",
+      "url": "https://www.metmuseum.org/art/collection/search/45434"
+    },
+    "photo": {
+      "src": "/media/onda.jpg",
+      "author": "Katsushika Hokusai · immagine Open Access del Metropolitan Museum of Art",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://www.metmuseum.org/art/collection/search/45434"
+    },
+    "interests": [
+      "arte",
+      "storia"
+    ],
+    "aliases": [
+      "la grande onda di kanagawa",
+      "grande onda",
+      "great wave",
+      "hokusai"
+    ],
+    "facts": [
+      {
+        "question": "Dov’è il monte Fuji nella stampa?",
+        "keys": [
+          "fuji",
+          "monte",
+          "prospettiva",
+          "lontano",
+          "triangolo",
+          "piccolo"
+        ],
+        "answer": "Il monte Fuji è il piccolo profilo triangolare in lontananza. Il Met sottolinea il contrasto prospettico fra il monte e l’onda gigantesca in primo piano."
+      },
+      {
+        "question": "Come fu realizzata la stampa?",
+        "keys": [
+          "xilografia",
+          "xilografica",
+          "stampa",
+          "tecnica",
+          "carta",
+          "inchiostro",
+          "materiale",
+          "legno"
+        ],
+        "answer": "È una xilografia: la scheda del Met identifica una stampa da matrici di legno, con inchiostro e colore su carta."
+      },
+      {
+        "question": "Chi realizzò la Grande onda e quando?",
+        "keys": [
+          "hokusai",
+          "autore",
+          "artista",
+          "epoca",
+          "data",
+          "realizzo",
+          "secolo",
+          "1830",
+          "1832",
+          "edo"
+        ],
+        "answer": "L’autore è Katsushika Hokusai. Il Metropolitan Museum of Art data questo esemplare al 1830–1832 circa, durante il periodo Edo."
+      }
+    ]
+  },
+  {
+    "id": "william",
+    "name": "Ippopotamo «William»",
+    "city": "New York",
+    "area": "The Metropolitan Museum of Art",
+    "tag": "Antico Egitto",
+    "kind": "Reperto",
+    "period": "Medio Regno · inizi della XII dinastia",
+    "minutes": 15,
+    "lat": null,
+    "lng": null,
+    "summary": "Una statuetta egizia in faïence proveniente dalla tomba di Senbi, con un soprannome arrivato molto dopo.",
+    "story": "Il Metropolitan Museum of Art conserva una statuetta di ippopotamo in faïence proveniente dalla tomba di Senbi, a Meir. Risale agli inizi della XII dinastia del Medio Regno. Il museo racconta che il soprannome William fu dato molto più tardi da una famiglia che ne teneva una riproduzione in casa.",
+    "source": {
+      "name": "The Metropolitan Museum of Art · 17.9.1",
+      "url": "https://www.metmuseum.org/it/art/collection/search/544227"
+    },
+    "photo": {
+      "src": "/media/william.jpg",
+      "author": "The Metropolitan Museum of Art · immagine Open Access",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "url": "https://www.metmuseum.org/it/art/collection/search/544227"
+    },
+    "references": [
+      "/media/william-alt.jpg"
+    ],
+    "interests": [
+      "arte",
+      "storia"
+    ],
+    "aliases": [
+      "ippopotamo william",
+      "ippopotamo",
+      "william",
+      "figura di ippopotamo"
+    ],
+    "facts": [
+      {
+        "question": "Da dove proviene la statuetta?",
+        "keys": [
+          "provenienza",
+          "proviene",
+          "tomba",
+          "meir",
+          "senbi",
+          "ritrovato",
+          "dinastia"
+        ],
+        "answer": "Proviene dalla tomba di Senbi, a Meir in Egitto. Il Met la colloca agli inizi della XII dinastia del Medio Regno."
+      },
+      {
+        "question": "Di quale materiale è fatta la statuetta?",
+        "keys": [
+          "materiale",
+          "faience",
+          "faïence",
+          "tecnica",
+          "fatta"
+        ],
+        "answer": "La statuetta è in faïence, come indica la scheda dell’opera del Metropolitan Museum of Art."
+      },
+      {
+        "question": "Perché l’ippopotamo si chiama William?",
+        "keys": [
+          "nome",
+          "chiama",
+          "soprannome",
+          "soprannominato",
+          "famiglia",
+          "punch"
+        ],
+        "answer": "Il soprannome William viene da una famiglia citata dal museo: aveva una riproduzione della statuetta e ne raccontò la storia alla rivista Punch."
+      }
+    ]
+  }
+]

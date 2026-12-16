@@ -1,0 +1,72 @@
+const a=require('node:assert/strict')
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright')
+const url=process.env.HERITAGE_URL||'http://127.0.0.1:8000'
+const out=process.env.TESSITURA_SCREENSHOTS
+if(!process.env.IWER_BUNDLE)throw Error('Imposta IWER_BUNDLE con un runtime IWER 2.9.2 già compilato.')
+if(out)require('node:fs').mkdirSync(out,{recursive:true})
+const test=(p,name)=>p.getByTestId('tessitura-'+name)
+;(async()=>{
+ const b=await chromium.launch({...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}), args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--enable-webgl']})
+ try{
+ const p=await b.newPage({viewport:{width:1366,height:1050}})
+ const errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ const boot=async(p)=>{
+  await p.goto(url)
+  await p.getByRole('button',{name:'Capitolo 4',exact:true}).click()
+  await p.getByRole('button',{name:/Leggi un intreccio/}).click()
+  await test(p,'analyze').waitFor()
+ }
+ await boot(p)
+ await test(p,'analyze').click()
+ await p.waitForFunction(()=>document.querySelector('[data-testid="tessitura-result"]')?.textContent.includes('concordano: Tela'))
+ const progress=test(p,'progress')
+ await test(p,'under').click()
+ a.equal(await progress.textContent(),'0/36')
+ for(let i=0;i<36;i++)await test(p,(Math.floor(i/6)+i%6)%2===0?'over':'under').click()
+ a.equal(await progress.textContent(),'36/36')
+ if(out)await p.locator('.te-grid').screenshot({path:out+'/tessitura.png'})
+ if(out)await p.locator('.te-workshop').screenshot({path:out+'/tessitura-telaio.png'})
+ await test(p,'sample-saia').click()
+ await test(p,'sequence').fill('101010010101101010010101101010010101')
+ await test(p,'analyze').click()
+ await p.waitForFunction(()=>document.querySelector('[data-testid="tessitura-result"]')?.textContent.includes('Nessuna identificazione'))
+ a.ok(await test(p,'over').isDisabled())
+ await p.setViewportSize({width:390,height:850})
+ a.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390)
+ a.deepEqual(errors,[])
+ await p.close()
+ console.log('Desktop: analisi Tela, 36 passaggi, disaccordo bloccante, mobile 390px')
+ const x=await b.newPage({viewport:{width:1440,height:1000}})
+ await x.addInitScript({path:process.env.IWER_BUNDLE})
+ await boot(x)
+ await test(x,'sample-saia').click()
+ await test(x,'analyze').click()
+ await x.waitForFunction(()=>document.querySelector('[data-testid="tessitura-result"]')?.textContent.includes('concordano: Saia'))
+ await test(x,'vr').click()
+ await x.waitForFunction(()=>document.querySelector('[data-testid="tessitura-vr"]')?.textContent.includes('Esci dalla VR'))
+ async function pick(xTarget){
+  await x.evaluate(xt=>{
+   const c=window.emulator.controllers.right
+   c.position.set(0,1.3,0)
+   const x=xt,y=1.21-1.3,z=-2.46,k=Math.hypot(x,y,z), w=1-z/k
+   const nx=y/k,ny=-x/k,m=Math.hypot(nx,ny,w)
+   c.quaternion.set(nx/m,ny/m,0,w/m)
+  },xTarget)
+  await x.waitForTimeout(500)
+  await x.evaluate(()=>window.emulator.controllers.right.updateButtonValue('trigger',1))
+  await x.waitForTimeout(350)
+  await x.evaluate(()=>window.emulator.controllers.right.updateButtonValue('trigger',0))
+  await x.waitForTimeout(450)
+ }
+ await pick(1.59)
+ a.equal(await test(x,'progress').textContent(),'0/36')
+ await pick(-1.59);await pick(-1.59);await pick(1.59)
+ await x.waitForFunction(()=>document.querySelector('[data-testid="tessitura-progress"]')?.textContent==='3/36')
+ if(out)await x.screenshot({path:out+'/tessitura-vr.png',timeout:8500})
+ await test(x,'vr').evaluate(el=>el.click())
+ await x.waitForFunction(()=>document.querySelector('[data-testid="tessitura-vr"]')?.textContent.includes('Entra nel telaio'))
+ a.equal(await test(x,'progress').textContent(),'3/36')
+ console.log('VR Meta Quest 3 emulato: errore non avanza, passa Sopra/Sopra/Sotto, esce con 3/36 persistenti.')
+ }finally{await b.close()}
+})().catch(err=>{console.error(err);process.exit(1)})

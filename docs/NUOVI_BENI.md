@@ -1,0 +1,12 @@
+# HeritageAI 8.2 — Beni museali del catalogo
+
+Il catalogo dimostrativo contiene otto schede curate: i sei monumenti già presenti, un’opera d’arte e un reperto. Le due schede museali usano le informazioni inventariali e catalografiche di The Metropolitan Museum of Art. I testi in italiano sono parafrasi editoriali originali. Periodo e provenienza non indicano che l’opera sia sempre esposta. I beni museali non vengono inclusi negli itinerari pedonali.
+
+| Scheda | Fonte ufficiale e credito | Immagini redistribuite |
+| --- | --- | --- |
+| **La grande onda di Kanagawa** · Opera d’arte | [Scheda Met JP1847](https://www.metmuseum.org/art/collection/search/45434). Katsushika Hokusai, *Under the Wave off Kanagawa*, ca. 1830–1832, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929. | `frontend/public/media/onda.jpg` · [file Open Access originale del Met](https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/main-image). |
+| **Ippopotamo «William»** · Reperto | [Scheda Met 17.9.1](https://www.metmuseum.org/it/art/collection/search/544227). Manifattura egizia, Medio Regno, inizi della XII dinastia; dono di Edward S. Harkness, 1917. | `frontend/public/media/william.jpg` · [vista principale Open Access](https://collectionapi.metmuseum.org/api/collection/v1/iiif/544227/1216904/main-image). `frontend/public/media/william-alt.jpg` · [vista alternativa Open Access](https://collectionapi.metmuseum.org/api/collection/v1/iiif/544227/1216901/main-image). |
+
+Le immagini sono marcate **Public Domain** sulle schede degli oggetti. The Met distribuisce le immagini Open Access sotto [Creative Commons Zero v1.0](https://creativecommons.org/publicdomain/zero/1.0/); vedi la [politica Open Access del museo](https://www.metmuseum.org/it/hubs/open-access). I file JPEG del progetto sono ricompressi, senza alterare la composizione. Il credito è incluso sia qui sia nelle schede dell’app.
+
+Riconoscimento su repertorio, **non** classificazione generale di opere o reperti: la corrispondenza sfrutta le caratteristiche visive della foto campione e può non riuscire con viste, illuminazioni o sfondi molto diversi. Per William sono incluse due viste documentate. I file non costituiscono scansioni tridimensionali. Nei test si ritrovano l’identità della stampa e quella della vista alternativa del reperto anche su JPEG ricompresso e ridotto; non si misura l’accuratezza su fotografie nuove in museo.

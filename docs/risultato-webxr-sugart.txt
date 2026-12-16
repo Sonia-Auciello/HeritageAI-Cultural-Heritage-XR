@@ -1,0 +1,3 @@
+MR: sessione emulata, rilevamento della superficie e posizionamento; ancore create: 1
+4.5 MR: controller emulato seleziona livelli e avvia/ferma movimento, senza cambiare ancora.
+Collaudo superato (Chromium e IWER/SEM). Non dimostra il funzionamento su hardware fisico.

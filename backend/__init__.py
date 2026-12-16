@@ -1,0 +1,1 @@
+"""HeritageAI: applicazione dimostrativa locale."""

@@ -1,0 +1,42 @@
+.vr-gallery{--vr-ink:#18392e;--vr-paper:#f8efdf;--vr-gold:#e5bc7b;--vr-muted:#46584c;min-width:0;color:var(--vr-ink);padding:clamp(14px,3vw,26px);background:#fffaf0;border:1px solid #daccb4;border-radius:22px}
+.vr-gallery *{box-sizing:border-box}
+.vr-gallery-header{display:flex;align-items:end;justify-content:space-between;gap:8px}
+.vr-gallery-header p,.vr-counter,.vr-tag{margin:0;font:800 .69rem/1.3 system-ui,sans-serif;letter-spacing:.13em;color:#805126}
+.vr-gallery-header h2{color:#19392f;margin:6px 0 0;font:600 clamp(2.2rem,5vw,4.35rem)/.97 Georgia,serif;letter-spacing:-.05em}
+.vr-gallery-header h2 em{font-weight:400;color:#8a5833}
+.vr-badge{align-self:start;border-radius:25px;border:1px solid #aebaa5;background:#e8eedf;color:#274735;font-size:.73rem;font-weight:700;padding:6px 9px;white-space:nowrap}
+.vr-intro{max-width:65ch;color:var(--vr-muted);margin:10px 0 16px;line-height:1.55}
+.vr-grid{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:10px;align-items:stretch}
+.vr-window{height:clamp(330px,44vw,520px);border:1px solid #49634e;background:#142b26;position:relative;overflow:hidden;border-radius:17px}
+.vr-window canvas{width:100%;height:100%;touch-action:none;cursor:grab;display:block}
+.vr-window canvas[hidden]{display:none}
+.vr-window canvas:active{cursor:grabbing}
+.vr-flat{display:grid;place-items:center;position:absolute;inset:0;color:#fff4d8;background:#183c2b;font-size:.83rem}
+.vr-flat img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.72}
+.vr-flat span{z-index:1;align-self:end;margin:12px;padding:8px 12px;border-radius:9px;background:#1a352b}
+.vr-record{min-width:0;background:#f4e8d1;border:1px solid #d6c6a9;padding:clamp(13px,2.2vw,24px);border-radius:16px;display:flex;flex-direction:column;align-items:stretch}
+.vr-record-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:7px;align-items:center}
+.vr-tag{color:#435748;letter-spacing:.06em}
+.vr-record h3{margin:13px 0 3px;font:600 clamp(1.45rem,3vw,2.35rem)/1.01 Georgia,serif;overflow-wrap:anywhere}
+.vr-record p:not(.vr-counter):not(.vr-tag){color:#47584b;line-height:1.46;font-size:.87rem}
+.vr-record .vr-metadata{margin:5px 0 0;color:#6b5639;font-weight:700}
+.vr-record .vr-credit{margin:4px 0;color:#586452;font-size:.71rem!important}
+.vr-record a{color:#28563b;text-decoration:underline;text-underline-offset:2px;word-break:break-word;font-size:.83rem}
+.vr-stations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:auto;padding-top:17px}
+.vr-gallery button{min-height:44px;background:#fbf4e6;border:1px solid #b5a686;color:#264634;border-radius:9px;padding:8px;font-weight:700;line-height:1.18}
+.vr-gallery button:hover:not(:disabled){background:#e8eddc}
+.vr-gallery button:focus-visible,.vr-gallery select:focus-visible{outline:2px solid #905e28;outline-offset:3px}
+.vr-gallery button:disabled{opacity:.64;cursor:default}
+.vr-select{margin-top:9px;color:#42584a;font-size:.76rem;font-weight:700}
+.vr-select select{display:block;width:100%;margin-top:4px;border:1px solid #b5a686;background:#fbf4e6;color:#203e30;border-radius:8px;padding:8px;min-height:40px}
+.vr-gallery-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:13px;border:1px solid #dbcbaa;background:#f6ebd6;border-radius:13px}
+.vr-gallery-controls strong{font:700 1rem Georgia,serif}
+.vr-gallery-controls p,.vr-help,.vr-status{margin:4px 0 0;color:#45574b;font-size:.78rem;line-height:1.48}
+.vr-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.vr-buttons button{white-space:nowrap}
+.vr-gallery .vr-primary{background:#244c38;color:#fff2d6;border-color:#244c38}
+.vr-gallery .vr-primary:hover:not(:disabled){background:#3a684e}
+.vr-help,.vr-status{margin-top:9px}
+.vr-status:not(:empty){border-left:3px solid #997847;padding-left:9px}
+@media(max-width:850px){.vr-grid{grid-template-columns:minmax(0,1fr)}.vr-window{height:clamp(268px,67vw,425px)}}
+@media(max-width:530px){.vr-gallery-controls{align-items:flex-start;flex-direction:column}.vr-grid{gap:7px}.vr-gallery-header{align-items:flex-start}.vr-badge{font-size:.64rem}.vr-record h3{margin-top:9px}}

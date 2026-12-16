@@ -1,0 +1,37 @@
+name: Collaudo HeritageAI
+'on': [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            frontend/package-lock.json
+            scripts/package-lock.json
+      - run: pip install -r requirements-test.txt
+      - run: npm --prefix frontend ci && npm --prefix frontend run build
+      - run: python -m pytest -q
+      - run: npm --prefix scripts ci
+      - run: npx --prefix scripts playwright install --with-deps chromium
+      - name: Collaudo end-to-end del percorso portfolio, senza modelli opzionali
+        run: |
+          python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000 > heritageai.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8000/api/health && break; sleep 1; done
+          node scripts/verifica_tesi.cjs
+      - name: Log in caso di errore
+        if: failure()
+        run: cat heritageai.log 2>/dev/null || true
+      - name: Collaudo dei profili studio e visitatori
+        run: sh scripts/prova_profili.sh

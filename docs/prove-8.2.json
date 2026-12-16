@@ -1,0 +1,245 @@
+[
+  {
+    "group": "Ritaglio centrale",
+    "label": "monte",
+    "sha256": "70c88e5179c117123d3a2fb7cf782f938d43fba746e473aab61c98ccd1aaa4d0",
+    "sift": "monte",
+    "ms": 5468,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "monte",
+    "sha256": "edfbc998f80cd0910502573da1910a1619900ee3f8d12ad83236d680ca14553a",
+    "sift": "monte",
+    "ms": 827,
+    "cnn": "monte",
+    "similarity": 0.9436
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "monte",
+    "sha256": "a946a124de198aca1dfdebe0585bc47ee438e32591b487fa960a3bac1d29c510",
+    "sift": "monte",
+    "ms": 564,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "basilica",
+    "sha256": "0a083c70401b1420627b95b891c52fab0ac7e8a30420b6120b6124e0c23cd453",
+    "sift": "basilica",
+    "ms": 481,
+    "cnn": "basilica",
+    "similarity": 0.9224
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "basilica",
+    "sha256": "8c065c0be80d0ae9ac75b66d890b4e9d584b0765267f94a8638d42c3eeafaee8",
+    "sift": "basilica",
+    "ms": 352,
+    "cnn": "basilica",
+    "similarity": 0.9636
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "basilica",
+    "sha256": "cb163fd4b49813abf268c285ecdd3f4b290c1c20d49213370b368229aae5bc02",
+    "sift": "basilica",
+    "ms": 396,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "svevo",
+    "sha256": "0cb9e54e65a074ba172d7e2ff72bb427abc7b00932e703709b10006cbc007dde",
+    "sift": "svevo",
+    "ms": 195,
+    "cnn": "svevo",
+    "similarity": 0.9238
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "svevo",
+    "sha256": "d58d2304e447a56510433608aa32c6484d8c6009394e5ed33e50d16647253dce",
+    "sift": "svevo",
+    "ms": 218,
+    "cnn": "svevo",
+    "similarity": 0.9582
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "svevo",
+    "sha256": "e8f909f02c80ba12fdf6b1acfa0570e9a1634309e884a8f524d75c2aa2fef9b6",
+    "sift": "svevo",
+    "ms": 224,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "colosseo",
+    "sha256": "32208270fb7b7b69a2f8237a1b7db917fe27343d2202ee403d588fbbd9040c99",
+    "sift": "colosseo",
+    "ms": 174,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "colosseo",
+    "sha256": "5c3389c2fafeb4577d8f84e2273cf0351bab97f85e71cd694a72a3403843ada4",
+    "sift": "colosseo",
+    "ms": 162,
+    "cnn": "colosseo",
+    "similarity": 0.9694
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "colosseo",
+    "sha256": "0eaabbdb2211a05c0c27f98f4cf12534b22ce73063632d551f8f9cd4f14148dc",
+    "sift": "colosseo",
+    "ms": 280,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "pantheon",
+    "sha256": "2b3e5f039f6ad63450233232a9e7b12229bd4a05e53e88ecbad4c31ca0b257c7",
+    "sift": "pantheon",
+    "ms": 283,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "pantheon",
+    "sha256": "da25446b9dc6ba38364c46b3abcb0d92bea0c037bf370e72f536b8dcd595c9f9",
+    "sift": "pantheon",
+    "ms": 224,
+    "cnn": "pantheon",
+    "similarity": 0.9507
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "pantheon",
+    "sha256": "e0911b36fe2c6b6d2f98b53a7516ed7bccbe6b733493d3b4c26368375689446b",
+    "sift": "pantheon",
+    "ms": 236,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "pisa",
+    "sha256": "92a47d5c6cd71a14ff68349c547f249f75a02ef528c6a55527db5288d4462803",
+    "sift": "pisa",
+    "ms": 195,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "pisa",
+    "sha256": "6de088d21215e60d423c981072c8a096a7bc2e6760b8e08edab6b5140745f50f",
+    "sift": "pisa",
+    "ms": 380,
+    "cnn": "pisa",
+    "similarity": 0.9609
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "pisa",
+    "sha256": "4a9292131fccef37ebe10463bf292695771d3437d60e0f3064f70bb43b85a086",
+    "sift": "pisa",
+    "ms": 293,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "onda",
+    "sha256": "4b91f39edc5aac1b2d28edee1e2dd6bcc867f1066448a5ca19aae79c54fd262f",
+    "sift": "onda",
+    "ms": 329,
+    "cnn": "onda",
+    "similarity": 0.8949
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "onda",
+    "sha256": "cb2ed0bdae42a1f4c16d8fa55252b3ac9a3492a3c183c584820c66ad788c889a",
+    "sift": "onda",
+    "ms": 457,
+    "cnn": "onda",
+    "similarity": 0.9011
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "onda",
+    "sha256": "e649c42da6237c203188478cd23ee68f31d2a0cd8b52b01ae4edba566bb8b214",
+    "sift": "onda",
+    "ms": 785,
+    "cnn": "onda",
+    "similarity": 0.9366
+  },
+  {
+    "group": "Ritaglio centrale",
+    "label": "william",
+    "sha256": "3c4b0a8428a445cc90102d4485fcf911726c18b9970523d9e9baffc96864897e",
+    "sift": "william",
+    "ms": 411,
+    "cnn": "william",
+    "similarity": 0.9179
+  },
+  {
+    "group": "Luce ridotta",
+    "label": "william",
+    "sha256": "1b235554e14b11699645e41d14aaca0c7007801de33568f02530dd5634c0decc",
+    "sift": "william",
+    "ms": 1005,
+    "cnn": "william",
+    "similarity": 0.9702
+  },
+  {
+    "group": "Rotazione 18°",
+    "label": "william",
+    "sha256": "00a07613ab64c49b714ec22d5b93d7d8d86733af236338343fba9675b97b654c",
+    "sift": "william",
+    "ms": 847,
+    "cnn": "william",
+    "similarity": 0.9415
+  },
+  {
+    "group": "Vista esclusa",
+    "label": "william",
+    "sha256": "49f0159062059f4577072a4f3b81cc96cf058e902641282d4189665e167b52fc",
+    "sift": "altro",
+    "ms": 449,
+    "cnn": "william",
+    "similarity": 0.9364
+  },
+  {
+    "group": "Fuori catalogo",
+    "label": "altro",
+    "sha256": "e3f2343875e1767bd2d3064e853161c4746586066ccf336de5b3dabf30622e03",
+    "sift": "altro",
+    "ms": 433,
+    "cnn": "altro",
+    "similarity": null
+  },
+  {
+    "group": "Fuori catalogo",
+    "label": "altro",
+    "sha256": "74139dcfd87ccd42855a9e35bcd6df9d08640d041f77d29115e381bdebf60a59",
+    "sift": "altro",
+    "ms": 274,
+    "cnn": "altro",
+    "similarity": null
+  }
+]

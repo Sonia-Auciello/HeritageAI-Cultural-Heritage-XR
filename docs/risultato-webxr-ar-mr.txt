@@ -1,0 +1,4 @@
+AR: sessione emulata, rilevamento della superficie e posizionamento; ancore create: 0
+MR: sessione emulata, rilevamento della superficie e posizionamento; ancore create: 1
+MR: il controller emulato ha selezionato i pulsanti 3D ancorati per livelli e rotazione.
+Collaudo superato (Chromium e IWER/SEM). Non dimostra il funzionamento su hardware fisico.
